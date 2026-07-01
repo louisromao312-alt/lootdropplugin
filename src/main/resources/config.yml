@@ -1,0 +1,22 @@
+# LootDropBridge – Server-Konfiguration
+# LootDrop B2B Gaming Loyalty Platform
+
+api:
+  base-url: "https://YOUR_PROJECT.supabase.co"
+  api-key: "YOUR_SUPABASE_SERVICE_ROLE_KEY"
+  server-id: "your-server-uuid"
+  timeout-ms: 10000
+  circuit-breaker-threshold: 5
+  circuit-breaker-cooldown-seconds: 120
+
+# Task-Definitionen: Events → LootCoins (begrenzt durch lokales Budget + Spieler-Limit)
+tasks:
+  - event: "PLAYER_KILL"
+    coins: 10
+    limit: 1000
+  - event: "WIN_BEDWARS"
+    coins: 50
+    limit: 5000
+
+link:
+  code-expiry-minutes: 15

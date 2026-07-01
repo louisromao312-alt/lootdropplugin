@@ -1,0 +1,5 @@
+# LootDropBridge – Lokales LootCoin-Budget (Anti-Inflation)
+# Spiegelt das vom B2B-Kunden gekaufte Coin-Budget. Nicht manuell erhöhen.
+
+budget: 0
+consumed: 0

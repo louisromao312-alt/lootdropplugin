@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+node_modules/
+.next/
+dist/
+.env
+.env.local
+discord-bot/.env
+web/.env.local
+.DS_Store
+**/.DS_Store

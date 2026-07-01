@@ -1,0 +1,23 @@
+name: LootDropBridge
+version: '${project.version}'
+main: com.lootdropbridge.LootDropBridge
+api-version: '1.20'
+description: Zentralbank für LootCoins – B2B Loyalty-Bridge zu Supabase
+author: LootDrop
+
+commands:
+  link:
+    description: Generiert einen Verknüpfungscode für dein LootDrop-Konto
+    usage: /link
+  lootdrop:
+    description: Admin-Befehle für das LootCoin-Server-Budget
+    usage: /lootdrop <status|add-budget> [token]
+    permission: lootdrop.admin
+
+permissions:
+  lootdrop.admin:
+    description: Zugriff auf Admin-Befehle (/lootdrop)
+    default: op
+  lootdrop.link:
+    description: Erlaubt die Kontoverknüpfung via /link
+    default: true
